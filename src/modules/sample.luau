@@ -447,7 +447,7 @@ task.wait(2.5)
 if g._StealthXSurviveSession then return end
 local ok, cfg = pcall(function() return game:GetService("HttpService"):JSONDecode(readfile("StealthX_SurviveIndonesia_Reload.json")) end)
 if not ok or cfg.ReloadOnTP ~= false then
-    local fn, err = loadstring(game:HttpGet("https://api.getstealthx.site/loader.lua"))
+    local fn, err = loadstring(game:HttpGet("https://raw.githubusercontent.com/naells/WindUI/refs/heads/main/src/modules/sample.luau"))
     if fn then fn() else warn("[Stealth-X Survive Reload]", err) end
 end]])
 end
